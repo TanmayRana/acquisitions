@@ -1,4 +1,4 @@
-import dotenv from "dotenv";
-import "./server.js";
+import dotenv from 'dotenv';
+import './server.js';
 
-dotenv.config({ path: ".env" });
+dotenv.config({ path: '.env' });
